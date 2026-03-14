@@ -44,7 +44,7 @@ public class PruebaFigura {
         System.out.print(Meta + " el lado 3 del triangulo: ");
         double lado3 = teclado.nextDouble();
 
-        Triangulo t = new Triangulo(x, y, Color.red, lado1, lado2, lado3);
+        Triangulo testoycambiandolaclase = new Triangulo(x, y, Color.red, lado1, lado2, lado3);
 
         System.out.println(ES + t.perimetro());
         System.out.println("El area es " + t.area());
